@@ -6,4 +6,4 @@ I build SaaS products and local AI tools. Currently building Fondacle and oreill
 
 [LinkedIn](https://www.linkedin.com/in/ryman-aboudou-9a36bb221/)
 
-[oreille](https://github.com/Ryman13005/oreille-mcp)
+[oreille](https://github.com/ryman-dev/oreille-mcp)
